@@ -95,6 +95,7 @@ With elements selected in the select tool, `SelectionActions` pins a small bar u
 ## Gotchas
 
 - pdf.js v6 `getAttachments()` returns names only. Bytes come from `getAttachmentContent(name)`.
+- Use pdf.js's legacy build. `vite.config.ts` aliases `pdfjs-dist` to `pdfjs-dist/legacy/build/pdf.mjs`, and `load.ts` loads the legacy worker. The modern build calls built-ins like `Map.prototype.getOrInsertComputed` without polyfills, so older Safari fails with "getOrInsertComputed is not a function". Switch the page script and the worker together.
 - Open text editors on `click`, not `pointerdown`, or the trailing focus change closes them.
 - The add-in writes gzip Parquet; `hyparquet-compressors` is required.
 - Missing native tags, ambiguous model identities, and unsupported paint types must remain explicit statuses; do not invent an authoritative geometry mapping.

@@ -11,6 +11,9 @@ export default defineConfig(({ mode }) => {
     const env = loadEnv(mode, fileURLToPath(new URL('.', import.meta.url)), ['OPENAI_', 'AGENT_PROVIDER', 'AWS_BEARER_TOKEN_BEDROCK', 'AWS_REGION', 'BEDROCK_MODEL_ID']);
     return {
         plugins: [react(), agentApiPlugin(resolveAgentConfig(env))],
+        // pdf.js's modern build calls very new built-ins (e.g. Map.prototype.getOrInsertComputed)
+        // without polyfills, which crashes older Safari/Chrome. The legacy build ships them.
+        resolve: { alias: [{ find: /^pdfjs-dist$/, replacement: 'pdfjs-dist/legacy/build/pdf.mjs' }] },
         server: { port: Number(process.env.DEV_PORT) || 5313, strictPort: true },
         test: { include: ['tests/**/*.test.ts'], setupFiles: ['tests/setup.ts'] },
     };

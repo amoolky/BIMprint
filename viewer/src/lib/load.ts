@@ -1,6 +1,6 @@
 import { readProvenance } from './provenance';
 import * as pdfjs from 'pdfjs-dist';
-import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
+import workerUrl from 'pdfjs-dist/legacy/build/pdf.worker.min.mjs?url';
 import { createNativeTagIndexer } from './nativeTags';
 import { ANNOTATIONS_FILE, parseAnnotations } from './save';
 import { importPdfAnnotations } from './importPdfAnnotations';
