@@ -1,5 +1,7 @@
 # Enhanced PDFs for Revit
 
+**Live demo:** https://enhanced-pdf-viewer.vercel.app/demo
+
 Export Revit drawings with their BIM data inside the PDF. The add-in uses Revit's native PDF export settings and adds an invisible, searchable text layer plus Apache Parquet attachments. Inspired by the [Speckle enhanced PDF demonstration](https://www.linkedin.com/feed/update/urn:li:activity:7524888428274950144/).
 
 ```mermaid
