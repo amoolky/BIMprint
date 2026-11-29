@@ -152,4 +152,4 @@
 
 .ui-logo { display: inline-flex; align-items: baseline; flex: none; color: var(--logo-text); font: var(--logo-font-weight) var(--logo-font-size)/1 var(--font-ui); letter-spacing: -.02em; white-space: nowrap; user-select: none; }
 .ui-logo-accent { color: var(--logo-accent); }
-.ui-logo-dot { display: inline-block; width: var(--logo-dot-size); height: var(--logo-dot-size); margin-left: .06em; background: var(--logo-dot); }
+.ui-logo-dot { display: inline-block; width: var(--logo-dot-size); height: var(--logo-dot-size); margin-left: .06em; vertical-align: calc(-1 * var(--logo-dot-drop)); background: var(--logo-dot); }

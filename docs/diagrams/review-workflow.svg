@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="980" viewBox="0 0 1720 980" role="img" aria-labelledby="title desc">
+  <title id="title">Enhanced PDF review workflow</title>
+  <desc id="desc">1. Export from Revit with the BIMprint. plugin. 2. Mark up in any PDF app; the hidden BIM data stays intact. 3. In the BIMprint. viewer, upgrade existing comments, tie new comments to elements and query the drawing. 4. Export the PDF and markup tables for Revit. 5. Import into Revit with the MCP plugin; Claude proposes model changes for one-click approval or rejection. Then re-export the updated drawings.</desc>
+  <style>@font-face { font-family: Manrope; font-weight: 200 800; src: url(data:font/woff;base64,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) format('woff'); }
+
+svg {    --primitive-color-ink-950: #111315; --primitive-color-ink-900: #1b1e20; --primitive-color-ink-800: #292d30;   --primitive-color-ink-500: #777f83; --primitive-color-white: #ffffff; --primitive-color-white-80: #cccccc;   --primitive-color-white-60: #999999; --primitive-color-green-500: #1bb574; --primitive-color-red-500: #ff4b5c;   --primitive-color-pink-300: #f4a7e9; --primitive-color-blue-500: #8ce3f2; --primitive-color-blue-600: #31c6e8;   --primitive-color-blue-selection: #47b4c9; --primitive-color-yellow-500: #efb12f;   --primitive-radius-1: 6px;   --primitive-font-family: Manrope, "Helvetica Neue", Arial, sans-serif;   --color-canvas: var(--primitive-color-ink-950); --color-surface: var(--primitive-color-ink-900);   --color-surface-raised: var(--primitive-color-ink-800); --color-text: var(--primitive-color-white);   --color-text-muted: var(--primitive-color-white-80); --color-text-subtle: var(--primitive-color-white-60);   --color-border: #474c50; --color-control-border: var(--primitive-color-ink-500);   --color-primary: var(--primitive-color-blue-500); --color-secondary: var(--primitive-color-red-500);   --color-tertiary-pink: var(--primitive-color-pink-300); --color-tertiary-green: var(--primitive-color-green-500);   --color-tertiary-yellow: var(--primitive-color-yellow-500); --color-selection: var(--primitive-color-blue-selection);   --color-annotation: var(--color-secondary); --color-metadata-link: var(--color-tertiary-green);   --font-ui: var(--primitive-font-family);   --logo-text: var(--color-text); --logo-accent: var(--color-primary); --logo-dot: var(--color-secondary);   /* PDF paper keeps document colors, not chrome tokens. */   --doc-paper: #ffffff; --doc-ink: #2b2b2b;  }
+text { font-family: var(--font-ui); fill: var(--color-text); }
+.bg { fill: var(--color-canvas); }
+.surface { fill: var(--color-surface); stroke: var(--color-border); stroke-width: 1; }
+.raised { fill: var(--color-surface-raised); stroke: var(--color-border); stroke-width: 1; }
+.raised-plain { fill: var(--color-surface-raised); }
+.divider { stroke: var(--color-border); stroke-width: 1; }
+.t-title { font-size: 28px; font-weight: 700; }
+.t-h3 { font-size: 18px; font-weight: 600; }
+.t-strong { font-size: 14px; font-weight: 600; }
+.t-body { font-size: 14px; font-weight: 400; fill: var(--color-text-muted); }
+.t-label { font-size: 13px; font-weight: 400; fill: var(--color-text-muted); }
+.t-label-strong { font-size: 13px; font-weight: 600; }
+.t-meta { font-size: 11px; font-weight: 400; fill: var(--color-text-subtle); }
+.t-meta-strong { font-size: 11px; font-weight: 600; fill: var(--color-text); }
+.t-badge { font-size: 14px; font-weight: 700; fill: var(--color-canvas); text-anchor: middle; }
+.t-on-primary { font-size: 13px; font-weight: 600; fill: var(--color-canvas); text-anchor: middle; }
+.t-doc { font-size: 8px; font-weight: 600; fill: var(--doc-ink); letter-spacing: .04em; }
+.subtle { fill: var(--color-text-subtle); }
+.muted { fill: var(--color-text-muted); }
+.primary { fill: var(--color-primary); }
+.secondary { fill: var(--color-secondary); }
+.green { fill: var(--color-tertiary-green); }
+.f-primary { fill: var(--color-primary); }
+.f-secondary { fill: var(--color-secondary); }
+.f-green { fill: var(--color-tertiary-green); }
+.f-canvas { fill: var(--color-canvas); }
+.s-primary { stroke: var(--color-primary); }
+.s-secondary { stroke: var(--color-secondary); }
+.s-green { stroke: var(--color-tertiary-green); }
+.s-control { stroke: var(--color-control-border); }
+.flow { fill: none; stroke: var(--color-text-muted); stroke-width: 2; }
+.flow-loop { fill: none; stroke: var(--color-primary); stroke-width: 2; stroke-dasharray: 6 6; }
+.arrowhead { fill: var(--color-text-muted); }
+.arrowhead-loop { fill: var(--color-primary); }
+.glyph { fill: none; stroke: var(--color-text); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.glyph-canvas { fill: none; stroke: var(--color-canvas); stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
+.paper { fill: var(--doc-paper); }
+.doc-wall { fill: none; stroke: var(--doc-ink); stroke-width: 5; stroke-linecap: square; }
+.doc-thin { fill: none; stroke: var(--doc-ink); stroke-width: 1; }
+.selection { fill: none; stroke: var(--color-selection); stroke-width: 10; stroke-linecap: butt; opacity: .85; }
+.logo { font-weight: 700; letter-spacing: -.02em; fill: var(--logo-text); }
+.logo-accent { fill: var(--logo-accent); }
+.logo-dot { fill: var(--logo-dot); }
+</style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrowhead" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+    <marker id="arrow-loop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="arrowhead-loop" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1720" height="980"/>
+
+  <!-- Header -->
+  <text class="t-title" x="64" y="76">From Revit to markup and back to Revit</text>
+  <text class="t-body" x="64" y="104">One enhanced PDF carries the model through review, then returns changes Revit can apply with one click.</text>
+  <text class="logo" x="1571.6" y="76.0" font-size="20.0px"><tspan class="logo-accent">BIM</tspan>print</text><rect class="logo-dot" x="1652.00" y="72.20" width="4.00" height="4.00"/>
+
+  <!-- Swimlanes -->
+  <rect class="surface" x="64" y="132" width="1592" height="268" rx="6"/>
+  <rect class="surface" x="64" y="412" width="1592" height="180" rx="6"/>
+  <rect class="surface" x="64" y="604" width="1592" height="300" rx="6"/>
+  <path class="divider" d="M224 132 V400 M224 412 V592 M224 604 V904"/>
+
+  <text class="t-h3" x="88" y="170">Revit</text>
+  <text class="t-meta" x="88" y="192">Autodesk Revit 2025</text>
+  <text class="logo" x="88.0" y="210.0" font-size="11.0px"><tspan class="logo-accent">BIM</tspan>print</text><rect class="logo-dot" x="132.22" y="207.91" width="2.20" height="2.20"/>
+  <text class="t-meta" x="140" y="210">add-in</text>
+
+  <text class="t-h3" x="88" y="450">Any PDF app</text>
+  <text class="t-meta" x="88" y="472">Acrobat, PDF-XChange,</text>
+  <text class="t-meta" x="88" y="488">Bluebeam, Preview…</text>
+
+  <text class="logo" x="88.0" y="642.0" font-size="18.0px"><tspan class="logo-accent">BIM</tspan>print</text><rect class="logo-dot" x="160.36" y="638.58" width="3.60" height="3.60"/>
+  <text class="t-h3" x="88" y="664">viewer</text>
+  <text class="t-meta" x="88" y="686">Runs in the browser</text>
+
+  <!-- Flow arrows (drawn first so cards sit on top) -->
+  <path class="flow" d="M394 368 V502 H578" marker-end="url(#arrow)"/>
+  <text class="t-meta" x="420" y="492">enhanced PDF</text>
+  <path class="flow" d="M734 572 V754 H918" marker-end="url(#arrow)"/>
+  <text class="t-meta" x="744" y="740">marked-up PDF</text>
+  <path class="flow" d="M1324 754 H1358" marker-end="url(#arrow)"/>
+  <path class="flow" d="M1500 664 V390" marker-end="url(#arrow)"/>
+  <text class="t-meta" x="1510" y="498">PDF + markup</text>
+  <text class="t-meta" x="1510" y="514">tables</text>
+  <path class="flow-loop" d="M1124 268 H556" marker-end="url(#arrow-loop)"/>
+  <text class="t-label-strong primary" x="840" y="256" text-anchor="middle">Next revision: re-export the updated drawings</text>
+
+  <!-- 1 Export -->
+  <rect class="raised" x="244" y="168" width="300" height="200" rx="6"/>
+  <circle cx="270" cy="198" r="14" class="f-primary"/><text class="t-badge" x="270" y="203">1</text>
+  <text class="t-h3" x="294" y="204">Export from Revit</text>
+  <text class="t-label" x="264" y="234">The plugin exports Revit's native PDF</text>
+  <text class="t-label" x="264" y="252">and embeds element data invisibly.</text>
+  <rect class="surface" x="264" y="270" width="260" height="80" rx="6"/>
+  <path class="glyph" d="M282 286 H298 L306 294 V334 H282 Z M298 286 V294 H306" style="stroke: var(--color-primary)"/>
+  <text class="t-strong" x="320" y="298">enhanced.pdf</text>
+  <text class="t-meta" x="320" y="318">Invisible text layer</text>
+  <text class="t-meta" x="320" y="336">Parquet: elements, parameters, …</text>
+
+  <!-- 2 Mark up anywhere -->
+  <rect class="raised" x="584" y="432" width="300" height="140" rx="6"/>
+  <circle cx="610" cy="462" r="14" class="f-primary"/><text class="t-badge" x="610" y="467">2</text>
+  <text class="t-h3" x="634" y="468">Mark up in any PDF app</text>
+  <text class="t-label" x="604" y="498">Clouds, notes and replies stay standard</text>
+  <text class="t-label" x="604" y="516">PDF annotations. The hidden BIM data</text>
+  <text class="t-label" x="604" y="534">rides along untouched.</text>
+  <path d="M818 534 q4 -10 12 -6 q6 -10 14 -2 q10 -2 8 8 q8 6 0 12 q2 10 -8 8 q-6 8 -14 2 q-10 4 -12 -6 q-8 -6 0 -16 z" fill="none" class="s-secondary" stroke-width="1.75"/>
+
+  <!-- 3 Viewer -->
+  <rect class="raised" x="924" y="624" width="400" height="260" rx="6"/>
+  <circle cx="950" cy="654" r="14" class="f-primary"/><text class="t-badge" x="950" y="659">3</text>
+  <text class="t-h3" x="974" y="660">Review in the viewer</text>
+
+  <rect class="surface" x="944" y="682" width="32" height="32" rx="6"/>
+  <path class="glyph" d="M960 706 V690 M953 697 L960 690 L967 697"/>
+  <text class="t-strong" x="992" y="694">Upgrade existing comments</text>
+  <text class="t-label" x="992" y="712">Markups from any PDF app are matched to</text>
+  <text class="t-label" x="992" y="728">elements; you accept each suggested link.</text>
+
+  <rect class="surface" x="944" y="746" width="32" height="32" rx="6"/>
+  <path class="glyph" d="M957 765 L963 759 M955 761 L952 764 A4 4 0 0 0 958 770 L961 767 M959 757 L962 754 A4 4 0 0 1 968 760 L965 763"/>
+  <text class="t-strong" x="992" y="758">Tie new comments to elements</text>
+  <text class="t-label" x="992" y="776">Click a wall, door or room and the note</text>
+  <text class="t-label" x="992" y="792">links to that element.</text>
+
+  <rect class="surface" x="944" y="810" width="32" height="32" rx="6"/>
+  <path class="glyph" d="M958 832 A6 6 0 1 0 958 820 A6 6 0 1 0 958 832 M962.5 830.5 L968 836"/>
+  <text class="t-strong" x="992" y="822">Query the drawing</text>
+  <text class="t-label" x="992" y="840">“Which exterior walls have no fire rating?”</text>
+  <text class="t-label" x="992" y="856">Answers cite element IDs.</text>
+
+  <!-- 4 Export to Revit -->
+  <rect class="raised" x="1364" y="664" width="272" height="180" rx="6"/>
+  <circle cx="1390" cy="694" r="14" class="f-primary"/><text class="t-badge" x="1390" y="699">4</text>
+  <text class="t-h3" x="1414" y="700">Export to Revit</text>
+  <text class="t-label" x="1384" y="726">Save writes the PDF plus markup</text>
+  <text class="t-label" x="1384" y="744">tables the Revit plugin reads:</text>
+  <rect class="surface" x="1384" y="758" width="170" height="22" rx="6"/><text class="t-meta-strong" x="1394" y="773">markups.parquet</text>
+  <rect class="surface" x="1384" y="784" width="170" height="22" rx="6"/><text class="t-meta-strong" x="1394" y="799">markup-links.parquet</text>
+  <rect class="surface" x="1384" y="810" width="170" height="22" rx="6"/><text class="t-meta-strong" x="1394" y="825">markup-replies.parquet</text>
+
+  <!-- 5 Review in Revit -->
+  <rect class="raised" x="1124" y="152" width="512" height="232" rx="6"/>
+  <circle cx="1150" cy="182" r="14" class="f-primary"/><text class="t-badge" x="1150" y="187">5</text>
+  <text class="t-h3" x="1174" y="188">Approve changes in Revit</text>
+  <text class="t-label" x="1144" y="216">Import the marked-up PDF through the Revit MCP plugin. Claude reads</text>
+  <text class="t-label" x="1144" y="234">each markup and its linked elements, then proposes a model change.</text>
+  <rect class="surface" x="1144" y="250" width="472" height="90" rx="6"/>
+  <text class="t-label-strong" x="1162" y="276">Wall 676281 · Fire Rating</text>
+  <text x="1162" y="302" class="t-strong"><tspan class="subtle" font-weight="400">Blank</tspan><tspan class="muted" font-weight="400"> → </tspan><tspan class="primary">2 hr</tspan></text>
+  <text class="t-meta" x="1162" y="324">Markup: “Exterior walls need a 2 hr rating”</text>
+  <rect x="1432" y="279" width="84" height="32" rx="6" class="f-primary"/>
+  <text class="t-on-primary" x="1474" y="300">Approve</text>
+  <rect x="1524" y="279" width="76" height="32" rx="6" fill="none" class="s-control"/>
+  <text class="t-label-strong" x="1562" y="300" text-anchor="middle">Reject…</text>
+  <text class="t-meta" x="1144" y="366">Approve applies one undoable change. Reject records a reason; the model stays untouched.</text>
+
+  <!-- Legend -->
+  <path class="flow" d="M64 944 H104" marker-end="url(#arrow)"/>
+  <text class="t-meta" x="114" y="948">File hand-off</text>
+  <path class="flow-loop" d="M212 944 H252" marker-end="url(#arrow-loop)"/>
+  <text class="t-meta" x="262" y="948">Next revision cycle</text>
+  <text class="t-meta" x="1656" y="948" text-anchor="end">Original PDFs are never modified; the review saves a separate -reviewed.pdf.</text>
+</svg>

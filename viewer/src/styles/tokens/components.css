@@ -96,6 +96,7 @@
   --logo-accent: var(--color-primary);
   --logo-dot: var(--color-secondary);
   --logo-dot-size: .2em;
+  --logo-dot-drop: .01em; /* lowers the square to the overshoot of the "t" curve */
 
   --toolbar-gap: var(--primitive-space-2);
   --toolbar-padding: var(--primitive-space-1);

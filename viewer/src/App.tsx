@@ -25,7 +25,7 @@ import { LOAD_STAGE_SPAN, loadEnhancedPdf, type LoadStage } from './lib/load';
 import { annotatedName, downloadPdf, printPdf } from './lib/print';
 import { buildAnnotatedPdf } from './lib/save';
 import { clearBrowserData, fingerprintBytes, loadSession, nextAnnotationNumber, saveSessionFile, saveSessionState, SESSION_VERSION, type SessionState } from './lib/session';
-import { demoFileFromLocation } from './lib/demo';
+import { DEMO_FILE, demoFileFromLocation } from './lib/demo';
 import { formatExportTime } from './lib/provenance';
 import { initialPanelSize, matchesMedia, nextPanelSize, panelGesture, SHORT_LAYOUT, type PanelSize } from './lib/mobile';
 import type { FocusRequest } from './lib/navigation';
@@ -276,44 +276,43 @@ export function App() {
         window.setTimeout(() => setLoading((current) => (current?.revealing ? null : current)), reduced ? 0 : REVEAL_MS);
     }, []);
 
-    // Reopen the remembered file and review after a reload.
+    // Explicit demo links start fresh. On the normal entry page, restore a local file when one
+    // exists; a new visitor gets the bundled drawing rather than an empty viewer.
     useEffect(() => {
         let cancelled = false;
         const request = openRequest.current;
-        loadSession().then(
-            (session) => {
-                if (cancelled) return;
-                setRestoring(false);
-                // The user already opened something else while storage was being read.
-                if (!session || request !== openRequest.current) return;
-                void open(new File([session.file.blob], session.file.fileName, { type: 'application/pdf' }), session.state ?? { fingerprint: session.file.fingerprint });
-            },
-            () => { if (!cancelled) setRestoring(false); },
-        );
-        return () => { cancelled = true; };
-    }, [open]);
-
-    // /demo (or #demo) starts from the bundled Snowdon Towers A101 drawing instead of the remembered
-    // file. Claiming the open request here makes the session restore above stand down.
-    useEffect(() => {
-        const demo = demoFileFromLocation(window.location);
-        if (!demo) return;
-        const request = ++openRequest.current;
-        let cancelled = false;
-        setRestoring(false);
-        setLoading({ fileName: demo.fileName, fraction: 0, ceiling: stageCeiling('reading'), step: LOAD_STEPS.reading });
-        fetch(demo.url).then(
-            async (response) => {
+        const openDemo = async () => {
+            const demo = demoFileFromLocation(window.location) ?? DEMO_FILE;
+            const demoRequest = ++openRequest.current;
+            setRestoring(false);
+            setLoading({ fileName: demo.fileName, fraction: 0, ceiling: stageCeiling('reading'), step: LOAD_STEPS.reading });
+            try {
+                const response = await fetch(demo.url);
                 if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
                 const blob = await response.blob();
-                if (cancelled || request !== openRequest.current) return;
+                if (cancelled || demoRequest !== openRequest.current) return;
                 void open(new File([blob], demo.fileName, { type: 'application/pdf' }));
-            },
-        ).catch((e) => {
-            if (cancelled || request !== openRequest.current) return;
-            setLoading(null);
-            setError(`Could not load the demo drawing ${demo.fileName}: ${errorText(e)}`);
-        });
+            } catch (e) {
+                if (cancelled || demoRequest !== openRequest.current) return;
+                setLoading(null);
+                setError(`Could not load the demo drawing ${demo.fileName}: ${errorText(e)}`);
+            }
+        };
+        if (demoFileFromLocation(window.location)) {
+            void openDemo();
+        } else {
+            loadSession().then((session) => {
+                if (cancelled || request !== openRequest.current) return;
+                if (session) {
+                    setRestoring(false);
+                    void open(new File([session.file.blob], session.file.fileName, { type: 'application/pdf' }), session.state ?? { fingerprint: session.file.fingerprint });
+                } else {
+                    void openDemo();
+                }
+            }).catch(() => {
+                if (!cancelled && request === openRequest.current) void openDemo();
+            });
+        }
         return () => { cancelled = true; };
     }, [open]);
 
